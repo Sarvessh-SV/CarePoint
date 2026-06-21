@@ -1,0 +1,46 @@
+{
+  "landing": {
+    "title": "مرحبًا بك في CarePoint",
+    "subtitle": "إدارة مبسطة لطابور المرضى للعيادات الحديثة.",
+    "patientView": "عرض المريض",
+    "receptionistDashboard": "لوحة تحكم موظف الاستقبال"
+  },
+  "login": {
+    "title": "تسجيل دخول الموظفين",
+    "pin": "أدخل رمز الوصول",
+    "pinPlaceholder": "الرمز (مثل 1234)",
+    "login": "تسجيل الدخول",
+    "invalidPin": "رمز غير صالح. يرجى المحاولة مرة أخرى."
+  },
+  "dashboard": {
+    "title": "لوحة تحكم موظف الاستقبال",
+    "callNext": "استدعاء المريض التالي",
+    "addPatient": "إضافة مريض",
+    "logout": "تسجيل خروج",
+    "currentServing": "يتم خدمته حاليًا",
+    "token": "رقم",
+    "waiting": "قيد الانتظار",
+    "namePlaceholder": "اسم المريض",
+    "phonePlaceholder": "رقم الهاتف",
+    "emergency": "حالة طوارئ",
+    "submit": "إضافة للطابور",
+    "cancel": "إلغاء",
+    "status": {
+      "waiting": "قيد الانتظار",
+      "serving": "يتم خدمته",
+      "completed": "مكتمل",
+      "skipped": "تم تخطيه",
+      "removed": "تمت إزالته"
+    },
+    "markCompleted": "إكمال",
+    "noPatients": "لا يوجد مرضى في الطابور."
+  },
+  "queue": {
+    "title": "غرفة انتظار العيادة",
+    "nowServing": "الآن يخدم",
+    "token": "رقم",
+    "upcoming": "الأرقام القادمة",
+    "pleaseProceed": "الرقم {{token}}، يرجى التوجه للاستشارة.",
+    "enableAudio": "تمكين الإعلانات الصوتية"
+  }
+}

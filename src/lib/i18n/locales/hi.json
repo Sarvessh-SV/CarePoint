@@ -1,0 +1,46 @@
+{
+  "landing": {
+    "title": "CarePoint में आपका स्वागत है",
+    "subtitle": "आधुनिक क्लीनिकों के लिए सुव्यवस्थित रोगी कतार प्रबंधन।",
+    "patientView": "रोगी दृश्य",
+    "receptionistDashboard": "रिसेप्शनिस्ट डैशबोर्ड"
+  },
+  "login": {
+    "title": "स्टाफ लॉगिन",
+    "pin": "एक्सेस पिन दर्ज करें",
+    "pinPlaceholder": "पिन (उदा. 1234)",
+    "login": "लॉगिन करें",
+    "invalidPin": "अमान्य पिन। कृपया पुनः प्रयास करें।"
+  },
+  "dashboard": {
+    "title": "रिसेप्शनिस्ट डैशबोर्ड",
+    "callNext": "अगले रोगी को बुलाएं",
+    "addPatient": "रोगी जोड़ें",
+    "logout": "लॉग आउट",
+    "currentServing": "वर्तमान में सेवारत",
+    "token": "टोकन",
+    "waiting": "प्रतीक्षारत",
+    "namePlaceholder": "रोगी का नाम",
+    "phonePlaceholder": "फ़ोन नंबर",
+    "emergency": "आपातकालीन मामला",
+    "submit": "कतार में जोड़ें",
+    "cancel": "रद्द करें",
+    "status": {
+      "waiting": "प्रतीक्षारत",
+      "serving": "सेवारत",
+      "completed": "पूरा हुआ",
+      "skipped": "छोड़ दिया",
+      "removed": "हटा दिया"
+    },
+    "markCompleted": "पूरा करें",
+    "noPatients": "कतार में कोई रोगी नहीं है।"
+  },
+  "queue": {
+    "title": "क्लीनिक प्रतीक्षा कक्ष",
+    "nowServing": "अब सेवारत",
+    "token": "टोकन",
+    "upcoming": "आगामी टोकन",
+    "pleaseProceed": "टोकन नंबर {{token}}, कृपया परामर्श के लिए आगे बढ़ें।",
+    "enableAudio": "ऑडियो घोषणाएँ सक्षम करें"
+  }
+}

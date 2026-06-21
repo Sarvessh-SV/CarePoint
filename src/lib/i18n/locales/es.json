@@ -1,0 +1,46 @@
+{
+  "landing": {
+    "title": "Bienvenido a CarePoint",
+    "subtitle": "Gestión optimizada de colas de pacientes para clínicas modernas.",
+    "patientView": "Vista del Paciente",
+    "receptionistDashboard": "Panel de Recepcionista"
+  },
+  "login": {
+    "title": "Acceso del Personal",
+    "pin": "Ingrese el PIN de acceso",
+    "pinPlaceholder": "PIN (ej. 1234)",
+    "login": "Iniciar Sesión",
+    "invalidPin": "PIN inválido. Por favor, inténtelo de nuevo."
+  },
+  "dashboard": {
+    "title": "Panel de Recepcionista",
+    "callNext": "Llamar al Siguiente",
+    "addPatient": "Agregar Paciente",
+    "logout": "Cerrar Sesión",
+    "currentServing": "Atendiendo Actualmente",
+    "token": "Turno",
+    "waiting": "En Espera",
+    "namePlaceholder": "Nombre del Paciente",
+    "phonePlaceholder": "Número de Teléfono",
+    "emergency": "Caso de Emergencia",
+    "submit": "Agregar a la Cola",
+    "cancel": "Cancelar",
+    "status": {
+      "waiting": "En Espera",
+      "serving": "Atendiendo",
+      "completed": "Completado",
+      "skipped": "Omitido",
+      "removed": "Eliminado"
+    },
+    "markCompleted": "Completar",
+    "noPatients": "No hay pacientes en la cola."
+  },
+  "queue": {
+    "title": "Sala de Espera",
+    "nowServing": "Atendiendo Ahora",
+    "token": "Turno",
+    "upcoming": "Próximos Turnos",
+    "pleaseProceed": "Turno número {{token}}, por favor pase a consulta.",
+    "enableAudio": "Habilitar Anuncios de Audio"
+  }
+}

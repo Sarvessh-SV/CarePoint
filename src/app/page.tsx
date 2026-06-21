@@ -1,65 +1,71 @@
-import Image from "next/image";
+'use client';
+
+import Link from 'next/link';
+import { useTranslation } from 'react-i18next';
+import { Button } from '@/components/ui/button';
+import { Logo } from '@/components/Logo';
+import { LanguageSwitcher } from '@/components/LanguageSwitcher';
+import { PlusCircle, Key, MonitorPlay, Heart } from 'lucide-react';
+import { motion } from 'framer-motion';
 
 export default function Home() {
+  const { t } = useTranslation();
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <div className="relative flex flex-col min-h-screen bg-zinc-50 dark:bg-black items-center justify-center p-4 overflow-hidden">
+      {/* Background elements */}
+      <div className="absolute top-[-20%] left-[-10%] w-[50%] h-[50%] bg-blue-500/5 blur-[120px] rounded-full pointer-events-none" />
+      <div className="absolute bottom-[-20%] right-[-10%] w-[50%] h-[50%] bg-blue-600/5 blur-[120px] rounded-full pointer-events-none" />
+
+      <div className="absolute top-4 right-4 z-10">
+        <LanguageSwitcher />
+      </div>
+      
+      <motion.div 
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5 }}
+        className="w-full max-w-xl text-center space-y-10 z-10"
+      >
+        <div className="space-y-4">
+          <div className="flex justify-center mb-6">
+            <Logo className="scale-125 md:scale-150" />
+          </div>
+          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50">
+            Welcome to <span className="text-blue-600 dark:text-blue-400">CarePoint</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="text-lg md:text-xl text-zinc-600 dark:text-zinc-400 max-w-md mx-auto font-medium">
+            Smart Clinic Queue & Patient Flow Management
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="grid grid-cols-1 gap-4 max-w-md mx-auto">
+          <Link href="/create-clinic" passHref>
+            <Button size="lg" className="w-full h-16 text-lg rounded-2xl gap-3 shadow-md hover:shadow-lg transition-all duration-300">
+              <PlusCircle className="w-6 h-6" />
+              Create New Clinic
+            </Button>
+          </Link>
+          
+          <Link href="/access-clinic" passHref>
+            <Button size="lg" variant="outline" className="w-full h-16 text-lg rounded-2xl gap-3 border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 shadow-sm hover:shadow-md transition-all duration-300">
+              <Key className="w-6 h-6 text-blue-500" />
+              Access Existing Clinic
+            </Button>
+          </Link>
+
+          <Link href="/queue" passHref>
+            <Button size="lg" variant="ghost" className="w-full h-16 text-base rounded-2xl gap-3 text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-900/50 transition-all duration-200">
+              <MonitorPlay className="w-5 h-5" />
+              Global Patient View (Legacy)
+            </Button>
+          </Link>
         </div>
-      </main>
+
+        <footer className="pt-8 text-xs text-zinc-400 dark:text-zinc-600 flex items-center justify-center gap-1">
+          Made with <Heart className="w-3.5 h-3.5 text-red-500 fill-red-500" /> for modern healthcare teams
+        </footer>
+      </motion.div>
     </div>
   );
 }

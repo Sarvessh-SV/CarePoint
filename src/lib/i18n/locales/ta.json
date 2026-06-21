@@ -1,0 +1,63 @@
+{
+  "landing": {
+    "title": "CarePoint க்கு வரவேற்கிறோம்",
+    "subtitle": "நவீன கிளினிக்குகளுக்கான சிறப்பான நோயாளி வரிசை மேலாண்மை.",
+    "patientView": "நோயாளி பார்வை",
+    "receptionistDashboard": "வரவேற்பாளர் பக்கம்"
+  },
+  "login": {
+    "title": "பணியாளர் உள்நுழைவு",
+    "pin": "PIN ஐ உள்ளிடவும்",
+    "pinPlaceholder": "PIN (எ.கா. 1234)",
+    "login": "உள்நுழைக",
+    "invalidPin": "தவறான PIN. மீண்டும் முயற்சிக்கவும்."
+  },
+  "dashboard": {
+    "title": "வரவேற்பாளர் பக்கம்",
+    "callNext": "அடுத்த நோயாளியை அழைக்கவும்",
+    "addPatient": "நோயாளியைச் சேர்",
+    "logout": "வெளியேறு",
+    "currentServing": "தற்போது கவனிப்பில்",
+    "token": "டோக்கன்",
+    "waiting": "காத்திருப்பு",
+    "namePlaceholder": "நோயாளி பெயர்",
+    "phonePlaceholder": "தொலைபேசி எண்",
+    "emergency": "அவசர வழக்கு",
+    "submit": "வரிசையில் சேர்",
+    "cancel": "ரத்து செய்",
+    "status": {
+      "waiting": "காத்திருப்பு",
+      "serving": "கவனிப்பில்",
+      "completed": "முடிந்தது",
+      "skipped": "தவிர்க்கப்பட்டது",
+      "removed": "நீக்கப்பட்டது"
+    },
+    "markCompleted": "முடிந்தது",
+    "noPatients": "வரிசையில் நோயாளிகள் இல்லை."
+  },
+  "queue": {
+    "title": "கிளினிக் காத்திருப்பு அறை",
+    "nowServing": "தற்போது கவனிப்பில்",
+    "token": "டோக்கன்",
+    "upcoming": "அடுத்த டோக்கன்கள்",
+    "pleaseProceed": "டோக்கன் எண் {{token}}, தயவுசெய்து ஆலோசனைக்கு செல்லவும்.",
+    "enableAudio": "ஆடியோ அறிவிப்புகளை இயக்கு",
+    "youAreNext": "தயாராக இருக்கவும். அடுத்து நீங்கள் தான்.",
+    "queueProgress": "வரிசை நிலை",
+    "positionOf": "நிலை {{current}} / {{total}}",
+    "runningLate": "தாமதம்",
+    "expected": "எதிர்பார்க்கப்படுவது: {{min}} நிமிடம்",
+    "current": "தற்போதைய நேரம்: {{min}} நிமிடம்",
+    "doctorAvailable": "மருத்துவர் தற்போது தயாராக உள்ளார்.",
+    "waitingNext": "அடுத்த ஆலோசனைக்காக காத்திருக்கிறார்.",
+    "importantNotice": "முக்கிய அறிவிப்பு",
+    "checkedIn": "வந்தாயிற்று",
+    "notArrived": "இன்னும் வரவில்லை",
+    "statusAvailable": "தயாராக உள்ளார்",
+    "statusBreak": "ஓய்வில்",
+    "statusUnavailable": "கிடைக்கவில்லை",
+    "priorityCase": "முன்னுரிமை",
+    "emergency": "அவசரம்",
+    "waitTime": "காத்திருப்பு நேரம்"
+  }
+}

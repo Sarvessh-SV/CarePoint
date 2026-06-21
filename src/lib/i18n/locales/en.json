@@ -1,0 +1,63 @@
+{
+  "landing": {
+    "title": "Welcome to CarePoint",
+    "subtitle": "Smart Clinic Queue & Patient Flow Management.",
+    "patientView": "Patient View",
+    "receptionistDashboard": "Receptionist Dashboard"
+  },
+  "login": {
+    "title": "Staff Login",
+    "pin": "Enter Access PIN",
+    "pinPlaceholder": "PIN (e.g. 1234)",
+    "login": "Login",
+    "invalidPin": "Invalid PIN. Please try again."
+  },
+  "dashboard": {
+    "title": "Receptionist Dashboard",
+    "callNext": "Call Next Patient",
+    "addPatient": "Add Patient",
+    "logout": "Logout",
+    "currentServing": "Currently Serving",
+    "token": "Token",
+    "waiting": "Waiting",
+    "namePlaceholder": "Patient Name",
+    "phonePlaceholder": "Phone Number",
+    "emergency": "Emergency Case",
+    "submit": "Add to Queue",
+    "cancel": "Cancel",
+    "status": {
+      "waiting": "Waiting",
+      "serving": "Serving",
+      "completed": "Completed",
+      "skipped": "Skipped",
+      "removed": "Removed"
+    },
+    "markCompleted": "Complete",
+    "noPatients": "No patients in queue."
+  },
+  "queue": {
+    "title": "Clinic Waiting Room",
+    "nowServing": "Now Serving",
+    "token": "Token",
+    "upcoming": "Upcoming Tokens",
+    "pleaseProceed": "Token number {{token}}, please proceed to consultation.",
+    "enableAudio": "Enable Audio Announcements",
+    "youAreNext": "Please be ready. You are next in line.",
+    "queueProgress": "Queue Progress",
+    "positionOf": "Position {{current}} of {{total}}",
+    "runningLate": "Running Late",
+    "expected": "Expected: {{min}} min",
+    "current": "Current: {{min}} min",
+    "doctorAvailable": "Doctor is currently available.",
+    "waitingNext": "Waiting for next consultation.",
+    "importantNotice": "Important Notice",
+    "checkedIn": "Checked In",
+    "notArrived": "Not Arrived Yet",
+    "statusAvailable": "Available",
+    "statusBreak": "On Break",
+    "statusUnavailable": "Unavailable",
+    "priorityCase": "Priority Case",
+    "emergency": "Emergency",
+    "waitTime": "Wait Time"
+  }
+}
